@@ -14,6 +14,7 @@
 * [CreateClass](https://github.com/JohnodonCode/EasyEvents/wiki/CreateClass)
 * [ClearItems](https://github.com/JohnodonCode/EasyEvents/wiki/ClearItems)
 * [Give](https://github.com/JohnodonCode/EasyEvents/wiki/Give)
+* [Door](https://github.com/JohnodonCode/EasyEvents/wiki/Door)
 * [Infect](https://github.com/JohnodonCode/EasyEvents/wiki/Infect)
 * [Scale](https://github.com/JohnodonCode/EasyEvents/wiki/Scale)
 * [HP](https://github.com/JohnodonCode/EasyEvents/wiki/HP)
