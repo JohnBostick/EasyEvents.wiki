@@ -22,3 +22,5 @@
 * [Last](https://github.com/JohnodonCode/EasyEvents/wiki/Last)
 * [Lights](https://github.com/JohnodonCode/EasyEvents/wiki/Lights)
 * [Broadcast](https://github.com/JohnodonCode/EasyEvents/wiki/Broadcast)
+
+## API:
