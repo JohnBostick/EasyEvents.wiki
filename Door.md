@@ -1,7 +1,7 @@
 # Door
 Door is a command that allows you to manage doors from your events. The syntax is as follows:
 ```
-door name open/close/lock/unlock/destroy [delay]
+door (name) (open/close/lock/unlock/destroy) [delay]
 ```
 The first argument (``name``) is the name of the door you are trying to modify. A list of door names is provided below. This is case sensitive.
 
@@ -18,12 +18,8 @@ door HID destroy 20
 ```
 
 ## Door names
-Below is a list of all door names
+These are all of the available door names
 ```
-Scp012
-
-Scp012Bottom
-
 Scp012Locker
 
 Scp049Armory
@@ -48,9 +44,9 @@ Scp173Armory
 
 Scp173Bottom 
 
-GR18 
+GR18Gate 
 
-Scp914 
+Scp914Gate
 
 CheckpointEntrance
 
